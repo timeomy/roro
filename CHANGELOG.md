@@ -4,6 +4,26 @@ Every release, newest first. Each heading is the version, the date, and one
 line on what the release is about. The release page on GitHub is built from
 the matching section.
 
+## 0.4.1 (2026-12-02): Safer builds and up to date dependencies
+
+### Changed
+
+- **Codex settings files are read more completely.** The TOML reader now
+  understands TOML 1.1, so a Codex `config.toml` that writes an inline table
+  over several lines is read and checked. Before, `roro scan` called such a
+  file invalid and could miss a secret written in it.
+- **A Codex settings file that sets the same key twice is reported, not
+  guessed at.** `roro scan` now says the file could not be read and names the
+  key, instead of silently using the last value.
+- **Dependencies updated:** cedar-go 1.9.4 (the policy engine; faster pattern
+  matching, no change to how policies are decided), the SQLite driver 1.63.0,
+  and the TOML reader 1.6.0.
+
+### Security
+
+- **Release builds use GitHub Actions pinned to exact commits**, so a moved
+  version tag cannot change what builds Roro.
+
 ## 0.4.0 (2026-11-24): Scan your MCP setup for risky entries
 
 ### New
