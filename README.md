@@ -482,4 +482,4 @@ are in [third_party/LICENSES.txt](third_party/LICENSES.txt).
 
 ## Maintainer
 
-Built and maintained by Jabez Kok.
+Built and maintained by Oxloz.

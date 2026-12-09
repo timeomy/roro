@@ -4,8 +4,7 @@ message: >-
   If you use this software, please cite it using the metadata from this file.
 type: software
 authors:
-  - given-names: Jabez
-    family-names: Kok
+  - name: Oxloz
 abstract: >-
   Roro is a standalone security proxy for the Model Context Protocol (MCP).
   It checks every tool call an AI agent makes against Cedar policy, can ask a
